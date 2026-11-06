@@ -45,7 +45,7 @@ The order follows my university syllabus and builds toward backend work.
 | Repo | What it is |
 |---|---|
 | [java-basics](https://github.com/subhamkar-codes/java-basics) | Java practice organised chapter by chapter |
-| [Coding-practice](https://github.com/subhamkar-codes/Coding-practice) | HackerRank and CodeChef solutions |
+| [Coding-practice](https://github.com/subhamkar-codes/Coding-practice) | HackerRank and CodeChef solutions AND LeetCode solutions |
 | [snake-water-gun-game](https://github.com/subhamkar-codes/snake-water-gun-game) | Full game in C with score tracking and replay |
 | [number-guessing-game-c](https://github.com/subhamkar-codes/number-guessing-game-c) | Number guessing game in C with difficulty levels |
 
