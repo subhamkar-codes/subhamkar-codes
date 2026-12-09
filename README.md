@@ -1,8 +1,15 @@
+<div align="center">
+
 # Hey, I'm Subham 👋
 
 **BCA Student · Aspiring Software Development Engineer · Java & Backend Development**
 
 🎓 SOA University (ITER), Bhubaneswar · Since September 2026 · 📍 Odisha, India
+
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/subham-kar-learns2007/)
+[![Instagram](https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white)](https://www.instagram.com/subham.code)
+
+</div>
 
 ---
 
@@ -21,14 +28,14 @@ I'm a BCA student building a strong foundation in computer science, software dev
 
 ## 🎯 Right Now
 
-| | Focus |
+| Area | Focus |
 |---|---|
-| ☕ **Learning** | Java, OOP, Spring Boot, SQL |
+| ☕ **Learning** | Java, OOP, Spring Boot, Spring Data JPA, SQL |
 | 🧩 **Practising** | LeetCode, CodeChef, HackerRank |
 | 🗄️ **Working with** | MySQL, JDBC, JPA |
-| 🛠️ **Building** | STUDENTS ASSEMBLY |
+| 🛠️ **Building** | STUDENTS ASSEMBLY (Spring Boot) |
 | 🔧 **Exploring** | Spring Security, backend architecture |
-| 🔗 **Habit** | Consistent learning, building and Git commits |
+| 🔗 **Habit** | Daily problem-solving and a daily GitHub push |
 
 ---
 
@@ -58,7 +65,7 @@ Fundamentals first, advanced engineering after.
 
 | Area | Status |
 |---|---|
-| JDBC | 🔥 Hands-on practice |
+| JDBC | ✅ CRUD demo completed |
 | Spring Boot & Spring MVC | 🔥 In progress |
 | Spring Data JPA / Hibernate | 🔥 In progress |
 | Spring Security | 🔥 Exploring through projects |
@@ -73,7 +80,7 @@ Fundamentals first, advanced engineering after.
 
 | Repository | Description |
 |---|---|
-| [STUDENTS ASSEMBLY](https://github.com/subhamkar-codes/student-management-system) | Java Spring Boot student management application with course management, authentication and database integration. In progress. |
+| [STUDENTS ASSEMBLY](https://github.com/subhamkar-codes/student-management-system) | Spring Boot and Thymeleaf student management application with course management, authentication and MySQL integration. In progress. Built with YouTube tutorials and AI assistance alongside my own work. |
 | [JDBC](https://github.com/subhamkar-codes/JDBC) | Java database connectivity, repository pattern and CRUD operations using MySQL. |
 | [DSA C/Java Practice](https://github.com/subhamkar-codes/dsa-c-java-practice) | Data structures and algorithms implemented in C and Java. |
 | [Coding-practice](https://github.com/subhamkar-codes/Coding-practice) | LeetCode, CodeChef and HackerRank problem-solving practice. |
@@ -85,7 +92,7 @@ Fundamentals first, advanced engineering after.
 
 ## 🗺️ Roadmap
 
-My full 2026–2029 learning and career plan:
+My full 2026-2029 learning and career plan:
 
 **[BCA SDE Engineering Roadmap →](ROADMAP.md)**
 
@@ -125,7 +132,6 @@ Primary goal: Software Development Engineering, starting with Java backend devel
 ![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
 ![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
 ![IntelliJ IDEA](https://img.shields.io/badge/IntelliJ%20IDEA-000000?style=for-the-badge&logo=intellijidea&logoColor=white)
-![VS Code](https://img.shields.io/badge/VS%20Code-007ACC?style=for-the-badge&logo=visualstudiocode&logoColor=white)
 
 > I add technologies to my profile based on hands-on experience, not just familiarity with their names.
 
