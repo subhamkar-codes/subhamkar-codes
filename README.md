@@ -32,9 +32,9 @@ I'm a BCA student building a strong foundation in computer science, software dev
 |---|---|
 | ☕ **Learning** | Java, OOP, Spring Boot, Spring Data JPA, SQL |
 | 🧩 **Practising** | LeetCode, CodeChef, HackerRank |
-| 🗄️ **Working with** | MySQL, JDBC, JPA |
+| 🗄️ **Working with** | MySQL, TiDB Cloud, JDBC, JPA |
 | 🛠️ **Building** | STUDENTS ASSEMBLY (Spring Boot) |
-| 🔧 **Exploring** | Spring Security, backend architecture |
+| 🔧 **Exploring** | Spring Security, Docker, backend architecture |
 | 🔗 **Habit** | Daily problem-solving and a daily GitHub push |
 
 ---
@@ -71,7 +71,7 @@ Fundamentals first, advanced engineering after.
 | Spring Security | 🔥 Exploring through projects |
 | REST API Development | 📌 Next learning milestone |
 | Software Engineering & Testing | 📌 Planned |
-| Docker & Deployment | 📌 Planned |
+| Docker & Deployment | 🔥 Hands-on project experience |
 | System Design | 📌 Long-term goal |
 
 ---
@@ -80,13 +80,27 @@ Fundamentals first, advanced engineering after.
 
 | Repository | Description |
 |---|---|
-| [STUDENTS ASSEMBLY](https://github.com/subhamkar-codes/student-management-system) | Spring Boot and Thymeleaf student management application with course management, authentication and MySQL integration. In progress. Built with YouTube tutorials and AI assistance alongside my own work. |
+| [STUDENTS ASSEMBLY](https://github.com/subhamkar-codes/student-management-system) | Java Spring Boot student management application featuring authentication, student and course management, enrollment, search, filtering and pagination. Dockerized and deployed on Render with TiDB Cloud. |
 | [JDBC](https://github.com/subhamkar-codes/JDBC) | Java database connectivity, repository pattern and CRUD operations using MySQL. |
 | [DSA C/Java Practice](https://github.com/subhamkar-codes/dsa-c-java-practice) | Data structures and algorithms implemented in C and Java. |
 | [Coding-practice](https://github.com/subhamkar-codes/Coding-practice) | LeetCode, CodeChef and HackerRank problem-solving practice. |
 | [java-basics](https://github.com/subhamkar-codes/java-basics) | Java programming practice organised chapter by chapter. |
 
-> I add projects here when they have meaningful work and documentation behind them.
+### 🚀 Featured Project: Students Assembly
+
+**A Java Spring Boot-based student management application.**
+
+🌐 **[Live Demo](https://students-assembly.onrender.com)**
+
+- Backend: Java, Spring Boot, Spring Data JPA
+- Frontend: Thymeleaf, HTML, Bootstrap
+- Database: MySQL (local development), TiDB Cloud (deployment)
+- Security: Spring Security, BCrypt
+- Build Tool: Maven
+- Containerization: Docker
+- Deployment: Render
+
+> Built with a combination of independent implementation, documentation, YouTube tutorials and AI assistance. Currently undergoing further development and testing.
 
 ---
 
@@ -119,6 +133,7 @@ Primary goal: Software Development Engineering, starting with Java backend devel
 **Database & Build Tools**
 
 ![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
+![TiDB](https://img.shields.io/badge/TiDB-FF5A00?style=for-the-badge&logo=tidb&logoColor=white)
 ![Maven](https://img.shields.io/badge/Apache%20Maven-C71A36?style=for-the-badge&logo=apachemaven&logoColor=white)
 
 **Frontend & Templating**
@@ -127,11 +142,14 @@ Primary goal: Software Development Engineering, starting with Java backend devel
 ![Thymeleaf](https://img.shields.io/badge/Thymeleaf-005F0F?style=for-the-badge&logo=thymeleaf&logoColor=white)
 ![Bootstrap](https://img.shields.io/badge/Bootstrap-7952B3?style=for-the-badge&logo=bootstrap&logoColor=white)
 
-**Developer Tools**
+**Developer Tools & Deployment**
 
 ![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
 ![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
 ![IntelliJ IDEA](https://img.shields.io/badge/IntelliJ%20IDEA-000000?style=for-the-badge&logo=intellijidea&logoColor=white)
+![VS Code](https://img.shields.io/badge/VS%20Code-007ACC?style=for-the-badge&logo=visualstudiocode&logoColor=white)
+![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
+![Render](https://img.shields.io/badge/Render-46E3B7?style=for-the-badge&logo=render&logoColor=black)
 
 > I add technologies to my profile based on hands-on experience, not just familiarity with their names.
 
