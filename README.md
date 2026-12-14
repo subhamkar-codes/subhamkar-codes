@@ -6,6 +6,7 @@
 
 🎓 SOA University (ITER), Bhubaneswar · Since September 2026 · 📍 Odisha, India
 
+[![Portfolio](https://img.shields.io/badge/Portfolio-C6FF4D?style=for-the-badge&logo=googlechrome&logoColor=black)](https://subhamkar-codes.github.io/)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/subham-kar-learns2007/)
 [![Instagram](https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white)](https://www.instagram.com/subham.code)
 
@@ -43,7 +44,7 @@ I'm a BCA student building a strong foundation in computer science, software dev
 
 Fundamentals first, advanced engineering after.
 
-**Core foundations**
+### Core Foundations
 
 | Area | Status |
 |---|---|
@@ -53,7 +54,7 @@ Fundamentals first, advanced engineering after.
 | DSA | 🔥 Foundations and problem-solving |
 | SQL & Databases | 🔥 In progress |
 
-**CS fundamentals**
+### CS Fundamentals
 
 | Area | Status |
 |---|---|
@@ -61,7 +62,7 @@ Fundamentals first, advanced engineering after.
 | Operating Systems | 📌 Planned |
 | Computer Networks | 📌 Planned |
 
-**Backend engineering**
+### Backend Engineering
 
 | Area | Status |
 |---|---|
@@ -106,7 +107,7 @@ Fundamentals first, advanced engineering after.
 
 ## 🗺️ Roadmap
 
-My full 2026-2029 learning and career plan:
+My full 2026–2029 learning and career plan:
 
 **[BCA SDE Engineering Roadmap →](ROADMAP.md)**
 
@@ -116,13 +117,13 @@ Primary goal: Software Development Engineering, starting with Java backend devel
 
 ## 🧰 Technologies & Tools
 
-**Languages**
+### Languages
 
 ![C](https://img.shields.io/badge/C-A8B9CC?style=for-the-badge&logo=c&logoColor=black)
 ![Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white)
 ![SQL](https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
 
-**Backend & Frameworks**
+### Backend & Frameworks
 
 ![Spring Boot](https://img.shields.io/badge/Spring%20Boot-6DB33F?style=for-the-badge&logo=springboot&logoColor=white)
 ![Spring MVC](https://img.shields.io/badge/Spring%20MVC-6DB33F?style=for-the-badge&logo=spring&logoColor=white)
@@ -130,19 +131,19 @@ Primary goal: Software Development Engineering, starting with Java backend devel
 ![Spring Security](https://img.shields.io/badge/Spring%20Security-6DB33F?style=for-the-badge&logo=springsecurity&logoColor=white)
 ![Hibernate](https://img.shields.io/badge/Hibernate-59666C?style=for-the-badge&logo=hibernate&logoColor=white)
 
-**Database & Build Tools**
+### Database & Build Tools
 
 ![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
 ![TiDB](https://img.shields.io/badge/TiDB-FF5A00?style=for-the-badge&logo=tidb&logoColor=white)
 ![Maven](https://img.shields.io/badge/Apache%20Maven-C71A36?style=for-the-badge&logo=apachemaven&logoColor=white)
 
-**Frontend & Templating**
+### Frontend & Templating
 
 ![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
 ![Thymeleaf](https://img.shields.io/badge/Thymeleaf-005F0F?style=for-the-badge&logo=thymeleaf&logoColor=white)
 ![Bootstrap](https://img.shields.io/badge/Bootstrap-7952B3?style=for-the-badge&logo=bootstrap&logoColor=white)
 
-**Developer Tools & Deployment**
+### Developer Tools & Deployment
 
 ![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
 ![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
@@ -169,8 +170,10 @@ Primary goal: Software Development Engineering, starting with Java backend devel
 
 ## 🔗 Connect With Me
 
-- 📸 Instagram: [@subham.code](https://www.instagram.com/subham.code)
+- 🌐 Portfolio: [subhamkar-codes.github.io](https://subhamkar-codes.github.io/)
 - 💼 LinkedIn: [Subham Kar](https://www.linkedin.com/in/subham-kar-learns2007/)
+- 📸 Instagram: [@subham.code](https://www.instagram.com/subham.code)
+- 💻 GitHub: [subhamkar-codes](https://github.com/subhamkar-codes)
 
 ---
 
