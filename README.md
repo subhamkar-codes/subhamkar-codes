@@ -1,11 +1,11 @@
-
-<div align="center">
+ <div align="center">
 
 # Hey, I'm Subham 👋
 
-**BCA Student · Aspiring Software Development Engineer · Java & Backend Development**
+**BCA Student · Aspiring Software Development Engineer · Backend Development**
 
-🎓 SOA University (ITER), Bhubaneswar · Since September 2026 · 📍 Odisha, India
+🎓 SOA University (ITER), Bhubaneswar · September 2026  
+📍 Odisha, India
 
 [![Portfolio](https://img.shields.io/badge/Portfolio-C6FF4D?style=for-the-badge&logo=googlechrome&logoColor=black)](https://subhamkar-codes.github.io/)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/subham-kar-learns2007/)
@@ -18,14 +18,17 @@
 
 ## 👨‍💻 About Me
 
-I'm a BCA student building a strong foundation in computer science, software development and problem-solving.
+I'm a BCA student building a strong foundation in computer science, programming, software development, and problem-solving.
 
-- Started with **C**, exploring pointers, arrays, strings, structures, file I/O and dynamic memory.
-- Currently focused on **Java, OOP, DSA, SQL and backend development**.
-- Exploring the Java backend ecosystem through **JDBC, Spring Boot, Spring MVC and Spring Data JPA**.
-- Built **Students Assembly**, my first full-stack Java Spring Boot project.
-- I care more about understanding *why* something works than memorising *how* to write it.
-- Long-term goal: become a well-rounded SDE who can design, build, debug and maintain reliable software.
+- Started programming with **C**, exploring pointers, arrays, strings, structures, file handling, and dynamic memory.
+- Currently focused on **Java, Object-Oriented Programming, DSA, SQL, and backend development**.
+- Exploring the **C++ programming language** alongside my existing Java and DSA practice.
+- Learning the web development fundamentals through **HTML, CSS, and JavaScript**.
+- Exploring the Java backend ecosystem through **JDBC, Spring Boot, Spring MVC, and Spring Data JPA**.
+- Built **Students Assembly**, a full-stack student management application using Java and Spring Boot.
+- Believe in understanding why something works instead of simply memorising how to write it.
+
+My long-term goal is to become a well-rounded Software Development Engineer capable of designing, building, debugging, and maintaining reliable software.
 
 ---
 
@@ -33,36 +36,41 @@ I'm a BCA student building a strong foundation in computer science, software dev
 
 | Area | Focus |
 |---|---|
-| ☕ **Learning** | Java, OOP, Spring Boot, Spring Data JPA, SQL |
-| 🧩 **Practising** | LeetCode, CodeChef, HackerRank |
-| 🗄️ **Working with** | MySQL, TiDB Cloud, JDBC, JPA |
-| 🛠️ **Completed** | STUDENTS ASSEMBLY (Spring Boot) |
-| 🔧 **Exploring** | REST APIs, Spring Security, Docker, backend architecture |
-| 🎓 **Academic Focus** | BCA Semester 1 |
+| ☕ Programming | Java, C++, C |
+| 🧩 Problem Solving | LeetCode, CodeChef, HackerRank |
+| 📚 DSA | Arrays, Strings, Linked Lists, Hashing and more |
+| 🗄️ Databases | SQL, MySQL, TiDB Cloud |
+| ⚙️ Backend | Spring Boot, Spring MVC, Spring Data JPA |
+| 🌐 Web Development | HTML, CSS, JavaScript fundamentals |
+| 🔌 API Development | REST APIs and HTTP fundamentals |
+| 🎓 Academics | BCA Semester 1 |
 
 ---
 
 ## 📚 Learning Path
 
-Fundamentals first, advanced engineering after.
+Fundamentals first. Advanced engineering after.
 
-### Core Foundations
+### Core Programming
 
 | Area | Status |
 |---|---|
 | C Programming | ✅ Core foundations completed |
-| Java | 🔥 In progress |
-| Object-Oriented Programming | 🔥 In progress |
-| DSA | 🔥 Foundations and problem-solving |
-| SQL & Databases | 🔥 In progress |
+| Java | 🔥 Actively learning |
+| Object-Oriented Programming | 🔥 Actively learning |
+| C++ | 🌱 Getting started |
+| Data Structures & Algorithms | 🔥 Practising and improving |
+| SQL & Databases | 🔥 Actively learning |
 
-### CS Fundamentals
+### Web Development
 
 | Area | Status |
 |---|---|
-| DBMS | 📌 Learning progressively |
-| Operating Systems | 📌 Planned |
-| Computer Networks | 📌 Planned |
+| HTML5 | 🌱 Getting started |
+| CSS3 | 📌 Upcoming |
+| JavaScript | 📌 Upcoming |
+| Responsive Web Design | 📌 Planned |
+| Frontend Projects | 📌 Planned |
 
 ### Backend Engineering
 
@@ -72,10 +80,18 @@ Fundamentals first, advanced engineering after.
 | Spring Boot & Spring MVC | 🔥 Learning and applying |
 | Spring Data JPA / Hibernate | 🔥 Learning and applying |
 | Spring Security | ✅ Applied in a project |
-| REST API Development | 📌 Next learning milestone |
+| REST API Development | 🎯 Next learning milestone |
 | Software Engineering & Testing | 📌 Planned |
 | Docker & Deployment | ✅ Hands-on project experience |
 | System Design | 📌 Long-term goal |
+
+### Computer Science Fundamentals
+
+| Area | Status |
+|---|---|
+| DBMS | 📌 Learning progressively |
+| Operating Systems | 📌 Planned |
+| Computer Networks | 📌 Planned |
 
 ---
 
@@ -83,9 +99,9 @@ Fundamentals first, advanced engineering after.
 
 | Repository | Description |
 |---|---|
-| [STUDENTS ASSEMBLY](https://github.com/subhamkar-codes/student-management-system) | Completed Java Spring Boot student management application with authentication, student and course management, enrollment, search, filtering and pagination. |
+| [STUDENTS ASSEMBLY](https://github.com/subhamkar-codes/student-management-system) | Full-stack Java Spring Boot student management application. |
 | [JDBC](https://github.com/subhamkar-codes/JDBC) | Java database connectivity, repository pattern and CRUD operations using MySQL. |
-| [DSA C/Java Practice](https://github.com/subhamkar-codes/dsa-c-java-practice) | Data structures and algorithms implemented in C and Java. |
+| [DSA Practice](https://github.com/subhamkar-codes/dsa-c-java-practice) | Data structures and algorithms implemented in C and Java. |
 | [Coding-practice](https://github.com/subhamkar-codes/Coding-practice) | LeetCode, CodeChef and HackerRank problem-solving practice. |
 | [java-basics](https://github.com/subhamkar-codes/java-basics) | Java programming practice organised chapter by chapter. |
 
@@ -117,7 +133,7 @@ Fundamentals first, advanced engineering after.
 | Backend | Java, Spring Boot, Spring MVC |
 | Persistence | Spring Data JPA, Hibernate |
 | Security | Spring Security, BCrypt |
-| Database | MySQL (local), TiDB Cloud (deployment) |
+| Database | MySQL, TiDB Cloud |
 | Frontend | Thymeleaf, HTML, CSS, Bootstrap, JavaScript |
 | Mapping | ModelMapper |
 | Logging | SLF4J, Logback |
@@ -135,7 +151,7 @@ My full 2026–2029 learning and career plan:
 
 **[BCA SDE Engineering Roadmap →](ROADMAP.md)**
 
-Primary goal: Software Development Engineering, starting with Java backend development.
+Primary direction: Software Development Engineering, starting with Java backend development.
 
 ---
 
@@ -144,9 +160,9 @@ Primary goal: Software Development Engineering, starting with Java backend devel
 ### 💻 Programming Languages
 
 ![C](https://img.shields.io/badge/C-A8B9CC?style=for-the-badge&logo=c&logoColor=black)
+![C++](https://img.shields.io/badge/C++-00599C?style=for-the-badge&logo=cplusplus&logoColor=white)
 ![Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white)
 ![SQL](https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
 
 ### ⚙️ Backend & Frameworks
 
@@ -157,18 +173,18 @@ Primary goal: Software Development Engineering, starting with Java backend devel
 ![Hibernate](https://img.shields.io/badge/Hibernate-59666C?style=for-the-badge&logo=hibernate&logoColor=white)
 ![JDBC](https://img.shields.io/badge/JDBC-007396?style=for-the-badge&logo=java&logoColor=white)
 
-### 🗄️ Databases
-
-![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
-![TiDB](https://img.shields.io/badge/TiDB-FF5A00?style=for-the-badge&logo=tidb&logoColor=white)
-
-### 🎨 Frontend & Templating
+### 🌐 Web Development
 
 ![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
 ![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
 ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
 ![Thymeleaf](https://img.shields.io/badge/Thymeleaf-005F0F?style=for-the-badge&logo=thymeleaf&logoColor=white)
 ![Bootstrap](https://img.shields.io/badge/Bootstrap-7952B3?style=for-the-badge&logo=bootstrap&logoColor=white)
+
+### 🗄️ Databases
+
+![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
+![TiDB](https://img.shields.io/badge/TiDB-FF5A00?style=for-the-badge&logo=tidb&logoColor=white)
 
 ### 🔧 Build & Version Control
 
@@ -187,7 +203,7 @@ Primary goal: Software Development Engineering, starting with Java backend devel
 ![VS Code](https://img.shields.io/badge/VS%20Code-007ACC?style=for-the-badge&logo=visualstudiocode&logoColor=white)
 ![MySQL Workbench](https://img.shields.io/badge/MySQL%20Workbench-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
 
-> I add technologies to my profile based on hands-on experience, not just familiarity with their names.
+> Technologies are listed according to my learning and hands-on experience. Familiarity does not mean mastery.
 
 ---
 
