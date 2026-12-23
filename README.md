@@ -101,7 +101,7 @@ Fundamentals first. Advanced engineering after.
 |---|---|
 | [STUDENTS ASSEMBLY](https://github.com/subhamkar-codes/student-management-system) | Full-stack Java Spring Boot student management application. |
 | [JDBC](https://github.com/subhamkar-codes/JDBC) | Java database connectivity, repository pattern and CRUD operations using MySQL. |
-| [DSA Practice](https://github.com/subhamkar-codes/dsa-c-java-practice) | Data structures and algorithms implemented in C and Java. |
+| [DSA Practice](https://github.com/subhamkar-codes/dsa-c-cpp-java-practice) | Data structures and algorithms implemented in C and Java. |
 | [Coding-practice](https://github.com/subhamkar-codes/Coding-practice) | LeetCode, CodeChef and HackerRank problem-solving practice. |
 | [java-basics](https://github.com/subhamkar-codes/java-basics) | Java programming practice organised chapter by chapter. |
 
