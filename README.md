@@ -2,7 +2,7 @@
 
 # Hey, I'm Subham 👋
 
-**BCA Student · Aspiring Software Development Engineer · Backend Development**
+### BCA Student · Aspiring Full-Stack Software Engineer · Applied AI
 
 🎓 SOA University (ITER), Bhubaneswar · September 2026  
 📍 Odisha, India
@@ -10,7 +10,6 @@
 [![Portfolio](https://img.shields.io/badge/Portfolio-C6FF4D?style=for-the-badge&logo=googlechrome&logoColor=black)](https://subhamkar-codes.github.io/)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/subham-kar-learns2007/)
 [![Email](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:karsubham669@gmail.com)
-[![Instagram](https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white)](https://www.instagram.com/subham.code/)
 
 </div>
 
@@ -18,21 +17,25 @@
 
 ## 👨‍💻 About Me
 
-I'm a BCA student building a strong foundation in computer science, programming, software development, and problem-solving.
+I'm a BCA student interested in building reliable software, solving engineering problems, and understanding how applications work under the hood.
+
+My long-term direction is **Full-Stack Software Engineering with Applied AI Integration**, with Java backend development as my primary technical foundation.
 
 - Started programming with **C**, exploring pointers, arrays, strings, structures, file handling, and dynamic memory.
-- Currently focused on **Java, Object-Oriented Programming, DSA, SQL, and backend development**.
-- Exploring the **C++ programming language** alongside my existing Java and DSA practice.
-- Learning the web development fundamentals through **HTML, CSS, and JavaScript**.
-- Exploring the Java backend ecosystem through **JDBC, Spring Boot, Spring MVC, and Spring Data JPA**.
+- Currently developing my skills in **Java, Object-Oriented Programming, DSA, and SQL**.
+- Exploring **C++** alongside my existing programming practice.
+- Learning web development fundamentals through **HTML, CSS, and JavaScript**.
+- Exploring backend engineering with **JDBC, Spring Boot, Spring MVC, and Spring Data JPA**.
 - Built **Students Assembly**, a full-stack student management application using Java and Spring Boot.
-- Believe in understanding why something works instead of simply memorising how to write it.
+- Interested in integrating AI capabilities into practical software applications as my engineering foundation grows.
 
-My long-term goal is to become a well-rounded Software Development Engineer capable of designing, building, debugging, and maintaining reliable software.
+I believe in understanding why something works instead of simply memorising how to write it.
+
+My goal is to become an engineer capable of designing, building, debugging, testing, deploying, and maintaining complete software products.
 
 ---
 
-## 🎯 Right Now
+## 🎯 Current Focus
 
 | Area | Focus |
 |---|---|
@@ -42,56 +45,64 @@ My long-term goal is to become a well-rounded Software Development Engineer capa
 | 🗄️ Databases | SQL, MySQL, TiDB Cloud |
 | ⚙️ Backend | Spring Boot, Spring MVC, Spring Data JPA |
 | 🌐 Web Development | HTML, CSS, JavaScript fundamentals |
-| 🔌 API Development | REST APIs and HTTP fundamentals |
+| 🔌 API Development | HTTP, JSON and REST APIs |
 | 🎓 Academics | BCA Semester 1 |
 
 ---
 
-## 📚 Learning Path
+## 🧭 Engineering Roadmap
 
-Fundamentals first. Advanced engineering after.
+My learning direction is organised around four engineering areas.
 
-### Core Programming
+### 1. Core Programming & Computer Science
 
-| Area | Status |
+| Technology / Area | Status |
 |---|---|
 | C Programming | ✅ Core foundations completed |
 | Java | 🔥 Actively learning |
 | Object-Oriented Programming | 🔥 Actively learning |
 | C++ | 🌱 Getting started |
-| Data Structures & Algorithms | 🔥 Practising and improving |
+| Data Structures & Algorithms | 🔥 Practising |
 | SQL & Databases | 🔥 Actively learning |
+| DBMS, Operating Systems, Networks | 📌 Progressive learning |
 
-### Web Development
+### 2. Backend Engineering
 
-| Area | Status |
-|---|---|
-| HTML5 | 🌱 Getting started |
-| CSS3 | 📌 Upcoming |
-| JavaScript | 📌 Upcoming |
-| Responsive Web Design | 📌 Planned |
-| Frontend Projects | 📌 Planned |
-
-### Backend Engineering
-
-| Area | Status |
+| Technology / Area | Status |
 |---|---|
 | JDBC | ✅ CRUD application completed |
 | Spring Boot & Spring MVC | 🔥 Learning and applying |
 | Spring Data JPA / Hibernate | 🔥 Learning and applying |
 | Spring Security | ✅ Applied in a project |
 | REST API Development | 🎯 Next learning milestone |
-| Software Engineering & Testing | 📌 Planned |
+| JUnit 5 & Mockito | 📌 Planned |
 | Docker & Deployment | ✅ Hands-on project experience |
 | System Design | 📌 Long-term goal |
 
-### Computer Science Fundamentals
+### 3. Frontend Engineering
 
-| Area | Status |
+| Technology / Area | Status |
 |---|---|
-| DBMS | 📌 Learning progressively |
-| Operating Systems | 📌 Planned |
-| Computer Networks | 📌 Planned |
+| HTML5 | 🌱 Getting started |
+| CSS3 | 📌 Upcoming |
+| JavaScript | 📌 Upcoming |
+| Responsive Web Design | 📌 Planned |
+| React | 📌 Planned |
+| Frontend / Backend Integration | 📌 Planned |
+
+### 4. Applied AI Integration
+
+| Technology / Area | Status |
+|---|---|
+| Python Fundamentals | 📌 Planned |
+| LLM APIs | 📌 Planned |
+| Prompt Engineering | 📌 Planned |
+| Structured AI Outputs | 📌 Planned |
+| Embeddings & Vector Databases | 📌 Planned |
+| Retrieval-Augmented Generation (RAG) | 📌 Planned |
+| AI Application Evaluation | 📌 Planned |
+
+*Technologies marked as planned or upcoming are learning goals, not claims of existing proficiency.*
 
 ---
 
@@ -104,6 +115,7 @@ Fundamentals first. Advanced engineering after.
 | [DSA Practice](https://github.com/subhamkar-codes/dsa-c-cpp-java-practice) | Data structures and algorithms implemented in C and Java. |
 | [Coding-practice](https://github.com/subhamkar-codes/Coding-practice) | LeetCode, CodeChef and HackerRank problem-solving practice. |
 | [java-basics](https://github.com/subhamkar-codes/java-basics) | Java programming practice organised chapter by chapter. |
+| [Web Development](https://github.com/subhamkar-codes/web-development) | Learning web development through lectures and hands-on practice. |
 
 ### 🏆 Featured Project: Students Assembly
 
@@ -118,7 +130,7 @@ Fundamentals first. Advanced engineering after.
 
 **Key Features**
 
-- User registration, authentication and login security.
+- User registration and authentication.
 - Student management with CRUD operations.
 - Course management with CRUD operations.
 - Student enrollment management.
@@ -141,17 +153,26 @@ Fundamentals first. Advanced engineering after.
 | Containerization | Docker |
 | Deployment | Render |
 
-> **Status: Completed.** Built through independent implementation, documentation, tutorials and AI assistance. The project involved designing, integrating, testing and debugging application features while learning the Spring Boot ecosystem.
+**Status:** Completed.
+
+Built through independent implementation, documentation, tutorials and AI assistance, with hands-on involvement in integrating, testing, debugging and understanding application features.
 
 ---
 
-## 🗺️ Roadmap
+## 🗺️ Long-Term Roadmap
 
-My full 2026–2029 learning and career plan:
+**2026–2029: Full-Stack + Applied AI Engineering**
 
-**[BCA SDE Engineering Roadmap →](ROADMAP.md)**
+My roadmap focuses on:
 
-Primary direction: Software Development Engineering, starting with Java backend development.
+1. Building strong programming and computer science fundamentals.
+2. Developing deeper Java backend engineering skills.
+3. Learning frontend development and React.
+4. Building complete full-stack applications.
+5. Integrating AI capabilities into practical software products.
+6. Understanding testing, deployment, infrastructure and system design.
+
+**[📖 Read the Complete Engineering Roadmap →](ROADMAP.md)**
 
 ---
 
@@ -203,7 +224,7 @@ Primary direction: Software Development Engineering, starting with Java backend 
 ![VS Code](https://img.shields.io/badge/VS%20Code-007ACC?style=for-the-badge&logo=visualstudiocode&logoColor=white)
 ![MySQL Workbench](https://img.shields.io/badge/MySQL%20Workbench-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
 
-> Technologies are listed according to my learning and hands-on experience. Familiarity does not mean mastery.
+*Listed technologies reflect my current learning and hands-on experience. Familiarity does not mean mastery.*
 
 ---
 
